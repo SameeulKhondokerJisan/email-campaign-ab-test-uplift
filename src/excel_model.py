@@ -142,8 +142,8 @@ def build(results: dict, deciles: pd.DataFrame) -> str:
         ("Return on e-mail spend", '=IF(B8=0,"-",B9/B8)', '=IF(C8=0,"-",C9/C8)', PCT, BLACK, "Net profit / e-mail cost"),
         ("Break-even cost per e-mail ($)", "=B7", "=C7", USD, BLACK, "Highest e-mail cost that still breaks even"),
         ("Break-even spend lift per customer ($)", '=IF(B6=0,"-",B8/B6)', '=IF(C6=0,"-",C8/C6)', USD, BLACK, "Lift needed to cover the e-mail cost"),
-        ("Low case: net profit at CI low ($)", f"=(Results!G6*B6-B8)*B10", f"=(Results!G7*C6-C8)*C10", USD0, BLACK, "Uses the 95% CI lower bound of the lift"),
-        ("High case: net profit at CI high ($)", f"=(Results!H6*B6-B8)*B10", f"=(Results!H7*C6-C8)*C10", USD0, BLACK, "Uses the 95% CI upper bound of the lift"),
+        ("Low case: net profit at CI low ($)", "=(Results!G6*B6-B8)*B10", "=(Results!G7*C6-C8)*C10", USD0, BLACK, "Uses the 95% CI lower bound of the lift"),
+        ("High case: net profit at CI high ($)", "=(Results!H6*B6-B8)*B10", "=(Results!H7*C6-C8)*C10", USD0, BLACK, "Uses the 95% CI upper bound of the lift"),
     ]
     for i, (label, f_m, f_w, fmt, color, note) in enumerate(lines, start=5):
         _cell(pnl, f"A{i}", label)

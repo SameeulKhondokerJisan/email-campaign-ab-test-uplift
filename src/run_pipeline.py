@@ -199,7 +199,11 @@ def main() -> dict:
     }
     config.RESULTS_JSON.write_text(json.dumps(results, indent=2, default=float))
 
-    from src import excel_model, report, tableau_workbook  # imported late: they read results.json
+    from src import (  # imported late: they read results.json
+        excel_model,
+        report,
+        tableau_workbook,
+    )
     excel_model.build(results, up["deciles"])
     tableau_workbook.build()
     report.render(results)
