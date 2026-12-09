@@ -1,5 +1,5 @@
-duckdb==2.0.0
-pandas==2.3.3
+duckdb==2.0.1
+pandas==3.1.2
 numpy==2.5.5
 scipy==1.18.1
 statsmodels==0.15.0
@@ -11,6 +11,6 @@ nbformat==5.11.1
 nbconvert==7.17.2
 ipykernel==7.4.0
 pytest==9.2.0
-certifi>=2024.0
+certifi>=2026.11.20
 nbclient==0.11.0
-tableauhyperapi==0.0.26479
+tableauhyperapi==0.0.27579
