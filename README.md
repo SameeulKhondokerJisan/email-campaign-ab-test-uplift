@@ -1,5 +1,7 @@
 # E-mail Campaign A/B Test and Uplift Targeting
 
+[![CI](https://github.com/SameeulKhondokerJisan/email-campaign-ab-test-uplift/actions/workflows/ci.yml/badge.svg)](https://github.com/SameeulKhondokerJisan/email-campaign-ab-test-uplift/actions/workflows/ci.yml)
+
 **Did two marketing e-mails make money, and who should get the next one?** A retailer randomly split
 64,000 recent customers into three groups: a Mens merchandise e-mail, a Womens merchandise e-mail, and
 no e-mail. This project measures the causal effect of each e-mail on visits, conversions and spend,
@@ -69,6 +71,8 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 make all          # download data, run the pipeline, execute the notebook, run tests
 ```
+
+The unit tests run without the data download (`make test`, a few seconds). GitHub Actions runs them, with `ruff check .`, on every push and pull request.
 
 Or step by step: `make data`, `make pipeline`, `make notebook`, `make test`. Results are reproducible
 (seed 42); `reports/results.json` holds every number quoted above.
